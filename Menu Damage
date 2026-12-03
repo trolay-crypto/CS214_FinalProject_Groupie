@@ -1,0 +1,7 @@
+# Deliberately damaged file for testing (T7). Good lines still load.
+Meal,M-001,Chicken Adobo,65.0,true,yes
+Drink,D-001,Iced Tea,abc,true,M
+Snack,S-001,Banana Cue
+Meal,M-001,Duplicate Adobo,60.0,true,no
+Pizza,X-001,Mystery,50.0,true,no
+Drink,D-002,Buko Juice,25.0,true,L

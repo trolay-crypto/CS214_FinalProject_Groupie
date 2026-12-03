@@ -1,0 +1,8 @@
+# type,id,name,basePrice,available,extra
+Meal,M-001,Chicken Adobo,65.0,true,yes
+Meal,M-002,Pork Sinigang,70.0,true,no
+Meal,M-003,Fried Fish,55.0,false,yes
+Drink,D-001,Iced Tea,20.0,true,M
+Drink,D-002,Buko Juice,25.0,true,L
+Snack,S-001,Banana Cue,10.0,true,2
+Snack,S-002,Turon,12.0,true,1
